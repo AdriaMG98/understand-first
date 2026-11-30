@@ -1,0 +1,10 @@
+{
+  "name": "understand-first",
+  "version": "1.0.0",
+  "description": "A skill for coding agents: research, compare real alternatives, check the person understands, plan, isolate in a worktree, delegate to subagents and verify end to end.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Adrià Martínez",
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test test/understand-first.test.mjs" }
+}
